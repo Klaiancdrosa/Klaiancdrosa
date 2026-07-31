@@ -1,4 +1,4 @@
-## Meu nome é Klaian Conceição da Rosa. Estou no último ano do Técnico em TI e cursando o 1º Semestre de ADS.
+## Meu nome é Klaian Conceição da Rosa. Estou 2º Semestre de Tecnologia em Inteligência Artificial na FMU.
 
 
 
