@@ -10,13 +10,13 @@
 ## Linguagens que utilizo :
 <div style="display: inline_block">
   
-[![My Skills](https://skillicons.dev/icons?i=css,html,mysql,vscode,java,js,php&perline=4)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=css,html,mysql,vscode,java,js&perline=4)](https://skillicons.dev)
 
 </div>
 
 ## Linguagens que estou estudando no momento:
 
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,aws&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,pytorch,aws,postgres&theme=dark)](https://skillicons.dev)
 
 ##
